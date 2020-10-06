@@ -1,0 +1,20 @@
+Unity 3D ゲーム制作
+
+- 第3ターム
+    - [[3rd term 1st week]] - 3D ゲーム制作入門: シーンにオブジェクトを配置する/3D Game Kit Lite を使う
+    - [[3rd term 2nd week]] - 3D 空間での力学: Rigidbody によるキャラクターの操作/接地判定
+    - [[3rd term 3rd week]] - カメラ制御
+    - [[3rd term 4th week]] - アニメーション
+    - [[3rd term 5th week]] - 3D で見た目を変えるには: マテリアル/テクスチャ/Skybox
+    - [[3rd term 6th week]] - まとめ
+- 第4ターム
+    - [[4th term 1st week]] - ナビゲーションシステム
+    - [[4th term 2nd week]] - 簡易モデリング
+    - [[4th term 3rd week]] - Timeline
+    - [[4th term 4th week]] - Particle Effect
+    - [[4th term 5th week]] - uGUI
+    - [[4th term 6th week]] - Post Processing Stack
+    - [[4th term 7th week]] - 審査会に向けて
+
+# 参考資料
+- [昨年度の内容](https://github.com/dsuz/unity-game-dev1-3d-2019/wiki)
