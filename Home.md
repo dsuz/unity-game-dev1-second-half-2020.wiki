@@ -2,7 +2,7 @@ Unity 3D ゲーム制作
 
 - 第3ターム
     - [[3rd term 1st week]] - 3D ゲーム制作入門: シーンにオブジェクトを配置する/3D Game Kit Lite を使う
-    - [[3rd term 2nd week]] - 3D 空間での力学: Rigidbody によるキャラクターの操作/接地判定
+    - [[3rd term 2nd week]] - 3D 空間での力学: Rigidbody コンポーネントによるキャラクターの操作/接地判定/Character Controller コンポーネント
     - [[3rd term 3rd week]] - カメラ制御
     - [[3rd term 4th week]] - アニメーション
     - [[3rd term 5th week]] - 3D で見た目を変えるには: マテリアル/テクスチャ/Skybox
