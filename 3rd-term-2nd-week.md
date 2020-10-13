@@ -33,18 +33,18 @@ PlayerTest シーンから既存のプレイヤープレハブを取り除き、
 
 オブジェクトを動かす仕組みとして、Rigidbody, Character Controller, Transform コンポーネントがある。以下のような違いがあることを意識しておく必要がある。
 
-|                         | Rigidbody                                                 | Character Controller                                         | Transform                                                    |
-| ----------------------- | --------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 力学的挙動              | 〇                                                        | ×                                                            | ×                                                            |
-| 重力の影響              | 影響を受ける                                              | 影響を受けない                                               | 影響を受けない                                               |
-| Rigidbody を押せるか    | 押せる                                                    | 押せない                                                     | 押せない                                                     |
-| 移動させる方法          | velocity プロパティ<br />AddForce 関数<br />など          | Move 関数<br />SimpleMove 関数<br />など                     | position プロパティ（瞬間移動）<br />Translate 関数（移動）  |
-| 当たり判定              | Collider を追加する<br /> OnCollisionEnter 関数などを使う | Character Controller に当たり判定がある<br />OnControllerColliderHit 関数で衝突判定をする<br />OnCollisionStay, OnCollisionExit に相当する機能はない | Collider を追加する<br />OnCollisionEnter 関数などを使う<br />自分か相手のどちらかに Rigidbody が必要<br />position プロパティで瞬間移動させると当たり判定が発生しない |
-| 接地判定                | 自分で実装しなければならない                              | Character Controller に isGrounded プロパティ (bool) があり、それで判定できる | ×                                                            |
-| Physics Material の影響 | 影響を受ける                                              | 影響を受けない                                               | ×                                                            |
-| 段差                    | 力学的挙動に従う                                          | Step Offset までの高さなら乗り越えられる                     | ×                                                            |
-| 坂道                    | 力学的挙動に従う                                          | Slope Limit までの角度なら登れる                             | ×                                                            |
-| ジャンプ処理            | 簡単に作れる                                              | 面倒                                                         | 面倒                                                         |
+|                         | Rigidbody                                                    | Character Controller                                         | Transform                                                    |
+| ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 力学的挙動              | 〇                                                           | ×                                                            | ×                                                            |
+| 重力の影響              | 影響を受ける                                                 | 影響を受けない                                               | 影響を受けない                                               |
+| Rigidbody を押せるか    | 押せる                                                       | 押せない                                                     | 押せない                                                     |
+| 移動させる方法          | velocity プロパティ<br />AddForce 関数<br />MovePosition 関数<br />など | Move 関数<br />SimpleMove 関数<br />など                     | position プロパティ（瞬間移動）<br />Translate 関数（移動）  |
+| 当たり判定              | Collider を追加する<br /> OnCollisionEnter 関数などを使う    | Character Controller に当たり判定がある<br />OnControllerColliderHit 関数で衝突判定をする<br />OnCollisionStay, OnCollisionExit に相当する機能はない | Collider を追加する<br />OnCollisionEnter 関数などを使う<br />自分か相手のどちらかに Rigidbody が必要<br />position プロパティで瞬間移動させると当たり判定が発生しない |
+| 接地判定                | 自分で実装しなければならない                                 | Character Controller に isGrounded プロパティ (bool) があり、それで判定できる | ×                                                            |
+| Physics Material の影響 | 影響を受ける                                                 | 影響を受けない                                               | ×                                                            |
+| 段差                    | 力学的挙動に従う                                             | Step Offset までの高さなら乗り越えられる                     | ×                                                            |
+| 坂道                    | 力学的挙動に従う                                             | Slope Limit までの角度なら登れる                             | ×                                                            |
+| ジャンプ処理            | 簡単に作れる                                                 | 面倒                                                         | 面倒                                                         |
 
 どの仕組みを使ってオブジェクトを動かすかは、その時により適切なものを使う必要がある。大まかに以下のような使い分けをする。
 
