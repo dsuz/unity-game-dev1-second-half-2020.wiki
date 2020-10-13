@@ -33,7 +33,7 @@ PlayerTest シーンから既存のプレイヤープレハブを取り除き、
 
 オブジェクトを動かす仕組みとして、Rigidbody, Character Controller, Transform コンポーネントがある。以下のような違いがあることを意識しておく必要がある。
 
-|                         | Rigidbody                                                    | Character Controller                                         | Transform                                                    |
+|                         | Rigidbody&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Character Controller                                         | Transform                                                    |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 力学的挙動              | 〇                                                           | ×                                                            | ×                                                            |
 | 重力の影響              | 影響を受ける                                                 | 影響を受けない                                               | 影響を受けない                                               |
