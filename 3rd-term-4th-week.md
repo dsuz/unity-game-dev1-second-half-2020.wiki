@@ -1,6 +1,6 @@
 # 今回のテーマ
 
-Animator, Animator Controller を使って、人間型 (Humanoid) のモデルをアニメーションさせる。この仕組みを Mecanim という。
+Animator コンポーネント, Animator Controller アセット、AnimationClip アセットを使って、人間型 (Humanoid) のモデルをアニメーションさせる。この仕組みを Mecanim という。
 
 ## プロジェクトの準備
 
