@@ -63,29 +63,29 @@ HumanoidPlayerTest シーンのポイントは、人型のキャラクターが�
    - Trigger 型の "Jump"
 4. この状態で一度実行し、実行中に Parameters の状態（値）が変わることを確認する
 5. 続いて以下のように State, Transition を設定する
-   - ![](https://user-images.githubusercontent.com/4126881/97338269-a244b300-18c4-11eb-9e74-36c7d72e0f21.png)
-     1. パラメーター Speed
-        - Float
-     2. パラメーター Jump
-        - Trigger
-     3. ステート Idle
-        - Motion: BasicMotions@Idle01
-     4. ステート Run
-        - Motion: BasicMotions@Run01
-     5. ステート Jump
-        - Motion: BasicMotions@JumpMidAir01
-     6. トランジション Idle -> Run
-        - Has Exit Time: false
-        - Conditions: Speed Greater 0.1
-     7. トランジション Run -> Idle
-        - Has Exit Time: false
-        - Conditions: Speed Less 0.1
-        - ここまで設定した時点で一度実行し、移動している時と静止している時にアニメーションが再生されることを確認するとよい
-     8. トランジション Any State -> Jump
-        - Has Exit Time: false
-        - Conditions: Jump
-     9. トランジション Jump -> Idle
-        - Has Exit Time: true
+   - <img src="https://user-images.githubusercontent.com/4126881/97338269-a244b300-18c4-11eb-9e74-36c7d72e0f21.png" width="60%" height="60%">
+   - ①パラメーター Speed
+     - Float
+   - ②パラメーター Jump
+      - Trigger
+   - ③ステート Idle
+      - Motion: BasicMotions@Idle01
+   - ④ステート Run
+      - Motion: BasicMotions@Run01
+   - ⑤ステート Jump
+      - Motion: BasicMotions@JumpMidAir01
+   - ⑥トランジション Idle -> Run
+      - Has Exit Time: false
+      - Conditions: Speed Greater 0.1
+   - ⑦トランジション Run -> Idle
+      - Has Exit Time: false
+      - Conditions: Speed Less 0.1
+      - ここまで設定した時点で一度実行し、移動している時と静止している時にアニメーションが再生されることを確認するとよい
+   - ⑧トランジション Any State -> Jump
+      - Has Exit Time: false
+      - Conditions: Jump
+   - ⑨トランジション Jump -> Idle
+      - Has Exit Time: true
 
 シーンを実行し、歩き回ったりジャンプしたらそれに応じたアニメーションが再生されることを確認しましょう。
 
