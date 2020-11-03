@@ -86,11 +86,10 @@
 
 以下のようにしてアセットストアの Skybox を試しましょう。
 
-1. [Skybox](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-4183) アセットをプロジェクトにインポートする
-2. メニューの Window > Rendering > Lighting Settings を選び、Lighting ウィンドウを表示する
-3. Skybox Material に sky,startday を設定する
+1. メニューの Window > Rendering > Lighting Settings を選び、Lighting ウィンドウを表示する
+2. Skybox Material に "sky,startday" を設定する（これがアセットとしてインポートしたマテリアルです）
    - ![](https://user-images.githubusercontent.com/4126881/67289541-be777c80-f519-11e9-991a-eee7c831b17d.png)
-4. Scene を実行してカメラを回転させ、Skybox の効果を確かめる
+3. Scene を実行してカメラを回転させ、Skybox の効果を確かめる
 
 # アセットストアでの探し方
 
