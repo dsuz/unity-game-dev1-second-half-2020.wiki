@@ -5,7 +5,7 @@ Unity 3D ゲーム制作
     - [[3rd term 2nd week]] - 3D 空間での力学: Rigidbody コンポーネントによるキャラクターの操作/接地判定/Character Controller コンポーネント
     - [[3rd term 3rd week]] - カメラ制御
     - [[3rd term 4th week]] - Humanoid のアニメーション (Mecanim), FPS の作り方
-    - [[3rd term 5th week]] - 3D で見た目を変えるには: マテリアル/テクスチャ/Skybox
+    - [[3rd term 5th week]] - 3D で見た目を変えるには: マテリアル/テクスチャ/Skybox, 近接攻撃の作り方
     - [[3rd term 6th week]] - まとめ
 - 第4ターム
     - [[4th term 1st week]] - ナビゲーションシステム
