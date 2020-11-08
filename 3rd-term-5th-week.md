@@ -9,9 +9,11 @@
 1. 攻撃アニメーションのアセット [Warrior Pack Bundle 1 FREE](https://assetstore.unity.com/packages/3d/animations/warrior-pack-bundle-1-free-36405) をプロジェクトにインポートする
 2. マテリアル＆テクスチャのアセット [Five Seamless Tileable Ground Textures](https://assetstore.unity.com/packages/2d/textures-materials/floors/five-seamless-tileable-ground-textures-57060) をプロジェクトにインポートする
 3. Skybox のアセット [Skybox](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-4183) をプロジェクトにインポートする
-4. [3rd_term_5th_week.unitypackage](https://github.com/dsuz/unity-game-dev1-second-half-2020/raw/master/Unitypackages/3rd_term_5th_week.unitypackage) をプロジェクトにインポートする
-5. HumanoidPlayerTest シーンを開く
-6. WASD で移動、スペースでジャンプ、左 Ctrl または左クリックで攻撃できることを確認する
+4. 新しいプロジェクトを作って作業している場合は [Martial Arts Low Poly Free Models Pack](https://assetstore.unity.com/packages/3d/characters/humanoids/humans/martial-arts-low-poly-free-models-pack-131893) をプロジェクトにインポートする
+    - 前回の続きとして同じプロジェクトで作業しており、既にプロジェクトにインポート済みである場合はインポートしなくてよい
+5. [3rd_term_5th_week.unitypackage](https://github.com/dsuz/unity-game-dev1-second-half-2020/raw/master/Unitypackages/3rd_term_5th_week.unitypackage) をプロジェクトにインポートする
+6. HumanoidPlayerTest シーンを開く
+7. WASD で移動、スペースでジャンプ、左 Ctrl または左クリックで攻撃できることを確認する
 
 # 参考資料
 
