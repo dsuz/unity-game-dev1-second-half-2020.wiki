@@ -55,6 +55,7 @@ RenderTexture は、カメラの映像をテクスチャに焼き付けるため
 
 ### 参考
 
+- [Unity 2019逆引き大全](https://www.shuwasystem.co.jp/book/9784798058702.html) 第20章 Render Textureの極意
 - [レンダーテクスチャを使ってカメラに映る映像をリアルタイムに描写する](https://gametukurikata.com/camera/rendertexture)
 
 ## Transform.LookAt 関数
