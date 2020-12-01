@@ -121,14 +121,15 @@ NavMeshSample シーンを参考に、Player に任意の人型 (Humanoid) モ�
 
 今回は平面上の最も簡単な Pathfinding を行ったが、以下を知っておく必要がある。
 
-1. NavMesh は実行前に Navigation Static して Bake する
+1. NavMesh は実行前に Bake する
    - つまり動かないオブジェクトにしか設定できない
    - 実行中に NavMesh を生成したい場合は NavMesh とは別の [NavMeshSurface](https://www.google.com/search?q=navmesh+surface+unity) コンポーネントを使わなければならない
-2. 動くオブジェクトを NavMesh Agent の障害物にしたい場合は、NavMeshObstacle コンポーネントを使う
-3. 立体的なマップに頭がぶつかって移動できない場合は、Agent Height を適切に指定し、頭がぶつからないようにする
-4. Walkable / Not Walkable に加えて Jump を指定し、繋がっていない地点へジャンプしたり飛び降りる設定ができる
-5. Drop Height, Jump Distance を指定して、飛び降りることができる高さ、ジャンプできる距離を指定する
-6. Max Slope を指定することで、登ることができる坂の角度を指定できる
-7. Step Height を指定することで、登ることができる段差の高さを指定できる
+2. マップを変更して障害物などの位置を変えたらまた Bake しなければならない
+3. 動くオブジェクトを NavMesh Agent の障害物にしたい場合は、NavMeshObstacle コンポーネントを使う
+4. 立体的なマップに頭がぶつかって移動できない場合は、Agent Height を適切に指定し、頭がぶつからないようにする
+5. Walkable / Not Walkable に加えて Jump を指定し、繋がっていない地点へジャンプしたり飛び降りる設定ができる
+6. Drop Height, Jump Distance を指定して、飛び降りることができる高さ、ジャンプできる距離を指定する
+7. Max Slope を指定することで、登ることができる坂の角度を指定できる
+8. Step Height を指定することで、登ることができる段差の高さを指定できる
 
-4~7. については[こちら](https://github.com/dsuz/unity-game-dev1-3d-2019/wiki/3rd-term-5th-week)を参照せよ。
+5~8. については[こちら](https://github.com/dsuz/unity-game-dev1-3d-2019/wiki/3rd-term-5th-week)を参照せよ。
