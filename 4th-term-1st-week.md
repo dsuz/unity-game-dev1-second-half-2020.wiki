@@ -115,7 +115,8 @@ NavMesh Agent を使うと「指定した座標」に NavMesh を使って移動
 
 ## 課題
 
-NavMeshSample シーンを参考に、Player に任意の人型 (Humanoid) モデル（LowpolyNinja_v1.1 以外のものを使うこと）を指定して、モデルをアニメーションさせよ。
+1. NavMeshSample シーンを参考に、Player に任意の人型 (Humanoid) モデル（LowpolyNinja_v1.1 以外のものを使うこと）を指定して、モデルをアニメーションさせよ。
+2. Cube あるいは Sphere オブジェクトをシーン上に置き、そのオブジェクトが Player の 1 メートル後ろをついてくるように設定せよ（ナビゲーションシステムを使うこと）
 
 # 備考
 
