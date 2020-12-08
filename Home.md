@@ -9,7 +9,7 @@ Unity 3D ゲーム制作
     - [[3rd term 6th week]] - まとめ
 - 第4ターム
     - [[4th term 1st week]] - ナビゲーションシステム
-    - [[4th term 2nd week]] - 簡易モデリング
+    - [[4th term 2nd week]] - ProBuilder（簡易モデリング）, ProGrids
     - [[4th term 3rd week]] - Timeline
     - [[4th term 4th week]] - Particle Effect
     - [[4th term 5th week]] - uGUI
