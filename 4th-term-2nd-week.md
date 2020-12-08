@@ -46,9 +46,9 @@ ProBuilder ウインドウを表示すると、シーンビューに ProBuilder 
 面や辺を選択して動かす時に、Shift を押しながら操作すると、「押し出す (exclude)」ことができます。これは多用するので覚えておきましょう。
 
 1. Shift を押さないで操作した場合
-   ![](https://user-images.githubusercontent.com/4126881/101500904-6c5e1880-39b2-11eb-92f2-75832598260e.gif)
+   - ![](https://user-images.githubusercontent.com/4126881/101500904-6c5e1880-39b2-11eb-92f2-75832598260e.gif)
 2. Shift を押しながら操作した場合
-   ![](https://user-images.githubusercontent.com/4126881/101500843-5a7c7580-39b2-11eb-999b-d91a457237fe.gif)
+   - ![](https://user-images.githubusercontent.com/4126881/101500843-5a7c7580-39b2-11eb-999b-d91a457237fe.gif)
 
 ## ProBuilder のさまざまな機能を使う
 
