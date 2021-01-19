@@ -1,14 +1,28 @@
 # 今回のテーマ
 
-今回のテーマは Post Processing です。これはカメラで撮影したものをゲームに映す際に画像にエフェクトを追加することができます。これを使うことで（少ない手間で）見た目を良くすることができます。
+- Post Processing パッケージを使って画面にエフェクトをかける
 
-# 準備
+# 何ができるのか
+
+Post Processing パッケージの機能を使うと、Camera コンポーネントで撮影したものをゲーム画面としてに表示する際に画面にエフェクトを追加することができる。これを使うことで（少ない手間で）見た目を良くすることができる。
+
+# 参考資料
+
+1. [現場ですぐに使える！ Unity 2019逆引き大全319の極意](https://www.shuwasystem.co.jp/book/9784798058702.html) - 第26章 Post Processingの極意
+2. [Unity デザイナーズ・バイブル](https://www.borndigital.co.jp/book/18319.html) - Part4　実践ツール編 06 Post Processing Stack v2によるシーンの絵作り
+3. [Post Processing パッケージの公式マニュアル（英語）](https://docs.unity3d.com/Packages/com.unity.postprocessing@2.1/manual/index.html)
+4. [Post Processing Stack V2の効果をスクリプトから動的に変更する](https://indie-du.com/entry/2019/03/06/190000)
+5. [PostProcessingStack V2のパラメータをTimelineで動的に制御したい](https://qiita.com/Maron_Vtuber/items/a60310779d0b790034a4)
+6. [Unity ルックデヴ講座 Post Processing Stack v2編](https://gaprot.jp/2018/08/01/unity-lookdev-post-processing-stack-v2/) - 各パラメータの説明がある
+7. [UnityのPostProcessing機能のV2について](https://gametukurikata.com/effect/postprocessingv2) - 各パラメータの説明がある
+
+# プロジェクトの準備
 
 以下のようにして、Post Processing パッケージのインポートと、簡単な FPS をセットアップする。
 
 1. Package Manager から Post Processing と Cinemachine をインポートする
    - Post Processing は 2.3.0 (現時点での verified の最新バージョン)を使う
-2. Asset Store から [Free LowPoly SciFi](https://assetstore.unity.com/packages/3d/environments/sci-fi/free-lowpoly-scifi-110070) 297.8KB をインポートする
+2. Asset Store から [Free LowPoly SciFi](https://assetstore.unity.com/packages/3d/environments/sci-fi/free-lowpoly-scifi-110070) (297.8KB) をインポートする
 3. [PlayerPrefab.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/4455b38324679294a6e5bc0e7a64e3d0f5aeb908/UnityPackages/PlayerPrefab.unitypackage) をインポートする
 4. Free LowPoly SciFi アセットに含まれている DemoScene シーンを duplicate (Ctrl+D) して、複製したシーンを開く
    - 元のシーンはバックアップとしてそのままにしておき、複製したものを使う
@@ -175,24 +189,22 @@ Post Processing を使ってエフェクトを追加するには：
 
 # その他
 
+## 参考になるアセット
+
 [3D Free Modular Kit](https://assetstore.unity.com/packages/3d/environments/3d-free-modular-kit-85732) アセット (13.2MB) も試してみるとよいでしょう。こちらは初めから Post-Processing を使って作られています。
 
 こういった「環境」を作るためのアセットは、[Asset Store の 3D > Environment のカテゴリ](https://assetstore.unity.com/3d/environments?category=3d%2Fenvironments&free=true&orderBy=1)にある。サイズが非常に大きかったり、環境にコライダーが追加されていないことがあったりするので注意が必要です。
 
-# 参考
+## 備考
 
-今回使ったパッケージは、"Post Processing Stack v2" と呼ばれています。v2 というからには Version 1 がありましたし、同様の機能がそれ以前は Image Effect として提供されていました（現在は Legacy Image Effect と呼ばれ、使用不可になっています）。Post Processing Stack v2 はそれらとは内容がかなり変わっているので、検索する場合は v2 の情報であることに注意が必要です。
+今回使ったパッケージは、"Post Processing Stack v2" と呼ばれています。v2 というからには Version 1 がありましたし、同様の機能がそれ以前は Image Effect として提供されていました（現在は Legacy Image Effect と呼ばれ、使用不可になっています）。Post Processing Stack v2 はそれらとは内容がかなり変わっているので、インターネット等で情報を検索する場合は v2 の情報であることに注意が必要です。
 
-- [Post Processing パッケージの公式マニュアル（英語）](https://docs.unity3d.com/Packages/com.unity.postprocessing@2.1/manual/index.html)
-- [Post Processing Stack V2の効果をスクリプトから動的に変更する](https://indie-du.com/entry/2019/03/06/190000)
-- [PostProcessingStack V2のパラメータをTimelineで動的に制御したい](https://qiita.com/Maron_Vtuber/items/a60310779d0b790034a4)
-- [Unity ルックデヴ講座 Post Processing Stack v2編](https://gaprot.jp/2018/08/01/unity-lookdev-post-processing-stack-v2/) - 各パラメータの説明がある
-- [UnityのPostProcessing機能のV2について](https://gametukurikata.com/effect/postprocessingv2) - 各パラメータの説明がある
+## おまけ
 
-# おまけ
+[FPS.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/master/UnityPackages/FPS.unitypackage) をインポートして Drum というプレハブをシーンに配置し、実行して Drum を撃つと吹き飛ぶ。これは基本的な FPS を作り方のサンプルとなっている。
 
-[FPS.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/master/UnityPackages/FPS.unitypackage) をインポートして Drum というプレハブをシーンに配置し、実行して Drum を撃つとダメージを与えて Drum は吹き飛ぶ。これは基本的な FPS を作り方のサンプルとなっている。
+**（注）**PlayerPrefab には ShootController を追加している。実行しても照準が表示されない場合は、プレハブと GameObject の関連性が切断されている可能性がある。その場合は PlayerPrefab の GameObject を一度削除し、あらためてプレハブを配置しなおすとよい。
 
-## 注意
+# 課題
 
-PlayerPrefab には ShootController を追加している。実行しても照準が表示されない場合は、プレハブと GameObject の関連性が切断されている可能性がある。その場合は PlayerPrefab の GameObject を一度削除し、あらためてプレハブを配置しなおすとよい。
+自分が作っているゲームに Post Processing を使ってエフェクトをかけて、動画とスクリーンショットを Slack のチャンネルに提出せよ。
