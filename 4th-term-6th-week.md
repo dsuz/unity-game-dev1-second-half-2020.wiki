@@ -28,7 +28,7 @@ git についての参考資料は特にない。[サル先生のGit入門](http
    - ProBuilder パッケージ
    - Cinemachine パッケージ
    - [Lowpoly ninja](https://assetstore.unity.com/packages/3d/characters/humanoids/lowpoly-ninja-157942) アセット
-2. [4th_term_6th_week.unitypackage](https://github.com/dsuz/unity-game-dev1-second-half-2020/raw/master/Unitypackages/6th_term_4th_week.unitypackage) をプロジェクトにインポートする
+2. [4th_term_6th_week.unitypackage](https://github.com/dsuz/unity-game-dev1-second-half-2020/raw/master/Unitypackages/4th_term_6th_week.unitypackage) をプロジェクトにインポートする
 3. _UI_IK/Sample シーンを実行し、エラーなどが出ずに実行できるか確認する
 
 # uGUI
